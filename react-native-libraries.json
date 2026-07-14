@@ -23410,5 +23410,17 @@
     "expoGo": true,
     "newArchitecture": true,
     "vegaos": true
+  },
+  {
+    "githubUrl": "https://github.com/deeplink-devtools/react-native-deeplink-devtools/tree/main/packages/cli",
+    "npmPkg": "react-native-deeplink-devtools",
+    "images": [
+      "https://dl.vengalath.com/rndl/deeplink-devtools-demo.gif"
+    ],
+    "ios": true,
+    "android": true,
+    "expoGo": true,
+    "newArchitecture": true,
+    "dev": true
   }
 ]
