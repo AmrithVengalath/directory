@@ -23410,5 +23410,12 @@
     "expoGo": true,
     "newArchitecture": true,
     "vegaos": true
+  },
+  {
+    "githubUrl": "https://github.com/AmrithVengalath/react-native-doctor-ci",
+    "images": [
+      "https://raw.githubusercontent.com/AmrithVengalath/react-native-doctor-ci/main/docs/assets/pr-annotation.png"
+    ],
+    "dev": true
   }
 ]
